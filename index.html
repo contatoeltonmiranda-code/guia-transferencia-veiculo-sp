@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia — Transferencia Digital de Veiculo (SP)</title>
+<style>
+:root{--bg:#0f1115;--paper:#181b22;--line:#262b36;--ink:#e8eaed;--mut:#9aa3b2;--acc:#3b82f6;--ok:#22c55e;--warn:#f59e0b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:40px 20px}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:29px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:34px;font-size:15px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px 28px;margin-bottom:20px}
+.card h2{font-size:19px;margin-bottom:16px}
+.step{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:none}
+.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
+.step .t{font-weight:700;margin-bottom:3px}
+.step .d{color:var(--mut);font-size:14.5px}
+table{width:100%;border-collapse:collapse;margin-top:6px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:14.5px}
+th{color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+tr.tot td{border-bottom:none;font-size:16px;color:var(--ok)}
+ul{list-style:none}
+li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line);font-size:14.5px}
+li:last-child{border-bottom:none}
+li::before{content:"¹3";position:absolute;left:2px;top:8px;color:var(--ok);font-weight:800}
+.note{background:rgba(245,158,11,.1);border-left:3px solid var(--warn);padding:14px 18px;border-radius:8px;margin-top:14px;font-size:14.5px;color:var(--mut)}
+.okbox{background:rgba(34,197,94,.1);border-left:3px solid var(--ok);padding:14px 18px;border-radius:8px;font-size:14.5px;color:var(--mut)}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Transferencia Digital de Veiculo — SP</h1>
+<div class="sub">Guia do processo realizado (TDV 100% online) — Detran.SP</div>
+
+<div class="card">
+<h2>As etapas (na ordem real)</h2>
+<div class="step"><div class="num">1</div><div><div class="t">Vendedor gera o ATPV-e</div><div class="d">Antiga DUT/recibo. O vendedor (proprietario atual) emite a Autorizacao para Transferencia de Propriedade do Veiculo e assina digitalmente via gov.br / app CDT.</div></div></div>
+<div class="step"><div class="num">2</div><div><div class="t">Comprador assina digitalmente</div><div class="d">O comprador confirma e assina a transferencia tambem pelo gov.br / app CDT. Os dois assinam — sem cartorio.</div></div></div>
+<div class="step"><div class="num">3</div><div><div class="t">Vistoria do veiculo (presencial)</div><div class="d">Comprador leva o carro a uma ECV (Empresa Credenciada de Vistoria) ou Detran. Confere chassi, motor, caracteristicas e estado. Vistoria aprovada libera a continuidade.</div></div></div>
+<div class="step"><div class="num">4</div><div><div class="t">Comprador inicia a TDV no Detran.SP</div><div class="d">detran.sp.gov.br &gt; Servicos &gt; Veiculos &gt; Transferir Veiculo. Sistema consulta debitos e calcula a taxa.</div></div></div>
+<div class="step"><div class="num">5</div><div><div class="t">Pagamento via Pix</div><div class="d">Paga a taxa de transferencia (TDV) + debitos pendentes (licenciamento, IPVA, multas). Prazo: 30 dias.</div></div></div>
+<div class="step"><div class="num">6</div><div><div class="t">Detran emite o CRLV-e</div><div class="d">Apos compensar o pagamento, o documento digital sai no nome do novo dono. Algumas horas ate 48h. Baixa no app CDT.</div></div></div>
+</div>
+
+<div class="card">
+<h2>Sobre a vistoria</h2>
+<div class="note"><b style="color:var(--ink)">Foi feita presencialmente.</b> A vistoria foi realizada numa ECV (Empresa Credenciada de Vistoria) antes de concluir a transferencia. Confere chassi, motor e caracteristicas do veiculo. So depois de aprovada o processo segue para o pagamento da TDV.</div>
+</div>
+
+<div class="card">
+<h2>Valores pagos (seu caso)</h2>
+<table>
+<tr><th>Item</th><th>Valor</th></tr>
+<tr><td>Vistoria (ECV, presencial)</td><td>R$ 120,00</td></tr>
+<tr><td>Transferencia de Veiculo (TDV)</td><td>R$ 295,83</td></tr>
+<tr><td>Licenciamento</td><td>R$ 174,08</td></tr>
+<tr class="tot"><td>Total geral pago</td><td>R$ 589,91</td></tr>
+</table>
+<div class="note">Vistoria paga na ECV (a parte). TDV + licenciamento pagos via Pix no Detran (R$ 469,91). IPVA e multas entram quando houver.</div>
+</div>
+
+<div class="card">
+<h2>Checklist pos-pagamento</h2>
+<ul>
+<li>Aguardar status mudar para "Pago" (compensacao do Pix)</li>
+<li>Veiculo ja aparece no app CDT = transferencia aceita e processando</li>
+<li>Aguardar aviso "CRLV-e emitido" (ate 48h)</li>
+<li>Baixar o CRLV-e no app Senatran / CDT</li>
+<li>Conferir nome, placa e Renavam no documento</li>
+<li>Guardar comprovante do Pix e protocolo</li>
+</ul>
+<div class="okbox" style="margin-top:14px"><b style="color:var(--ink)">Resultado:</b> carro 100% no seu nome. Documento digital vale como porte (celular ou impresso). Sem cartorio, sem presencial.</div>
+</div>
+
+<div class="card">
+<h2>Canais para consultar debitos (sem presencial)</h2>
+<ul>
+<li>App Senatran (CDT) — login gov.br</li>
+<li>Poupatempo Digital — app ou site</li>
+<li>App Detran.SP</li>
+<li>SEFAZ-SP (IPVA): ipva.fazenda.sp.gov.br — Renavam + placa</li>
+<li>App do banco (Itau, BB, Bradesco) — secao IPVA/Licenciamento</li>
+</ul>
+<div class="note">Se o site do Detran falhar na consulta de debitos: tente aba anonima, ou de madrugada. O modulo de debitos cai no horario de pico. Ouvidoria: 0800 171 0192.</div>
+</div>
+
+<div class="foot">Guia pessoal — processo concluido. Referencia para transferencias futuras.</div>
+</div></body></html>
